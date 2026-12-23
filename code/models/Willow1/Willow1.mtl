@@ -1,0 +1,7 @@
+newmtl Material
+Kd 1.00 1.00 1.00
+map_Kd textures/760f636242ad2107196d1456243c9cda.jpg
+norm textures/64b440b676fd9a96aa8956e7e05b2a8c.jpg
+map_ao textures/f429128830485eb9674d2aba84a3f1ad.jpg
+map_Pr textures/03ae6a5135bd983c561d7dbf86bdd482.jpg
+Pr 1.00
