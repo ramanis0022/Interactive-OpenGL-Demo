@@ -1,4 +1,34 @@
-# A10 Presentation: Grid-Based Area Lighting
+# Interactive OpenGL Graphics and Lighting Demo
+
+## What the project does
+
+This is an interactive C++ 3D graphics project built with OpenGL. It renders geometric and textured models, with camera controls, multiple projection modes, and lighting shaders. The presentation scene demonstrates an area light approximation by combining a 3 x 3 grid of point lights to produce softer illumination on scanned cat models.
+
+## Requirements to run
+
+- A C++20 compiler (the Makefile defaults to `g++`) and `make`.
+- OpenGL 3.3 support and a working graphics driver.
+- The development libraries for GLEW, GLFW, and Assimp.
+- The included `models/` assets and shader files.
+
+Build and launch from this `code/` directory so the relative shader and model paths resolve:
+
+```sh
+make
+./Main.out
+```
+
+## What changed
+
+The original project commit history shows the code developing from basic OpenGL setup and primitive shapes into an interactive 3D renderer. Major additions include:
+
+- A scene and mesh system, plus custom vector, matrix, and transform classes.
+- A controllable camera with mouse and keyboard input and multiple projection modes.
+- Imported 3D models, textured meshes, and material support.
+- Phong lighting with directional, point, and spot lights.
+- A presentation scene that approximates an area light with a 3 x 3 grid of point lights.
+
+See the [original repository commit history](https://github.com/mucsci-students/2026fa-375-RamaniSohil/commits/main/) for the development timeline.
 
 ## What was added
 
